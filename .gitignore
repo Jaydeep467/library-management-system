@@ -1,0 +1,10 @@
+target/
+*.class
+*.jar
+*.war
+.mvn/
+.idea/
+*.iml
+.vscode/
+*.log
+.env
